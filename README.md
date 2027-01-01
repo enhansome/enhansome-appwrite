@@ -131,7 +131,7 @@
 
 Showcase for projects built during [#30DaysOfAppwrite](https://30days.appwrite.io/)!!
 
-* [FoodMagic](https://github.com/Sameerkash/FoodMagic) ⭐ 73 | 🐛 4 | 🌐 Dart | 📅 2021-06-27
+* [FoodMagic](https://github.com/Sameerkash/FoodMagic) ⭐ 74 | 🐛 4 | 🌐 Dart | 📅 2021-06-27
 * [React Native Appwrite OAuth](https://github.com/DiegoBM/react-native-appwrite-oauth) ⭐ 24 | 🐛 2 | 🌐 TypeScript | 📅 2023-06-15
 * [Dart Online Compiler](https://github.com/aadarshadhakalg/BLoC-Appwrite) ⭐ 21 | 🐛 2 | 🌐 Dart | 📅 2021-10-14
 * [Todo With Flutter](https://github.com/SirusCodes/todo_appwrite) ⭐ 10 | 🐛 0 | 🌐 Dart | 📅 2021-05-26
@@ -237,7 +237,7 @@ The Almost Netflix series is a tutorial for building a Netflix clone with Appwri
 
 ### Mobile Development
 
-* [Appwrite + Appcelerator Titanium: A step by step guide](https://github.com/m1ga/from_zero_to_app/blob/master/appwrite_app.md) ⭐ 50 | 🐛 2 | 📅 2022-05-12
+* [Appwrite + Appcelerator Titanium: A step by step guide](https://github.com/m1ga/from_zero_to_app/blob/master/appwrite_app.md) ⭐ 49 | 🐛 1 | 📅 2022-05-12
 * [Write Unit Tests for Appwrite SDK on Flutter With Mockito](https://betterprogramming.pub/write-unit-test-for-appwrite-sdk-on-flutter-with-mockito-e0c3b403199e)
 * [Integrate Retool Mobile with Appwrite](https://imknight.com/integrate-retool-mobile-with-appwrite)
 * [Build a Twitter Clone with Appwrite and Riverpod | FreeCodeCamp](https://youtu.be/njLEDvoDjtk)
@@ -345,7 +345,7 @@ Share your apps here! Submit a pull request!
 
 ### React
 
-* **Multi-Tenant Cake House** - A Multi-Tenant app built with Appwrite and Refine [Website](https://refine.dev/docs/advanced-tutorials/multi-tenancy/appwrite/) | [Source Code](https://github.com/refinedev/refine/tree/master/examples/multi-tenancy/appwrite) ⭐ 36,099 | 🐛 86 | 🌐 TypeScript | 📅 2026-09-10
+* **Multi-Tenant Cake House** - A Multi-Tenant app built with Appwrite and Refine [Website](https://refine.dev/docs/advanced-tutorials/multi-tenancy/appwrite/) | [Source Code](https://github.com/refinedev/refine/tree/master/examples/multi-tenancy/appwrite) ⭐ 36,184 | 🐛 94 | 🌐 TypeScript | 📅 2026-09-10
 
 * **Appwrite + React Todo MVC** A simple todo app built with Appwrite and React. [Source Code](https://github.com/appwrite/todo-with-react) ⚠️ Archived [Demo](https://appwrite-todo-with-react.vercel.app/)
 
@@ -365,7 +365,7 @@ Share your apps here! Submit a pull request!
 
 * **Appwrite + React Google Drive Clone** - A simple google drive clone build with Appwrite and React. [Source Code](https://github.com/Emiliaaah/appwrite-auth-demo) ⚠️ Archived
 
-* **Jobwrite** - Jobwrite is a React JS app that lets users find jobs that best match their GitHub profile. It uses NLP technique to analyse and match users with job openings, scrapped from the internet. Loaded with features like GitHub OAuth, filter jobs and feedback options all possible with Appwrite. [Source Code](https://github.com/Dksie09/JobwriteYT) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2023-08-24 [Blog post](https://duckshie.notion.site/Building-Jobwrite-A-Smart-Job-Search-Platform-using-React-and-Appwrite-21f98b37c7054af3917df6ef1ff1c522?pvs=4) [Video tutorial](https://youtu.be/9z_Rz-13Hm0)
+* **Jobwrite** - Jobwrite is a React JS app that lets users find jobs that best match their GitHub profile. It uses NLP technique to analyse and match users with job openings, scrapped from the internet. Loaded with features like GitHub OAuth, filter jobs and feedback options all possible with Appwrite. [Source Code](https://github.com/Dksie09/JobwriteYT) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2023-08-24 [Blog post](https://duckshie.notion.site/Building-Jobwrite-A-Smart-Job-Search-Platform-using-React-and-Appwrite-21f98b37c7054af3917df6ef1ff1c522?pvs=4) [Video tutorial](https://youtu.be/9z_Rz-13Hm0)
 
 * **Infinite Scrolling with React + Appwrite** - A simple project to demonstrate infinite scroll paging. [Source Code](https://github.com/SakshiUppoor/infinite-scroll-demo) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-24
 
@@ -378,8 +378,6 @@ Share your apps here! Submit a pull request!
 * **User Auth** - User auth is a simple user authentication for web applications. It was made as a guide for your next application. [Source Code](https://github.com/HelixHEX/reactjs-appwrite_userauth) ⭐ 5 | 🐛 22 | 🌐 CSS | 📅 2023-01-05, [Blog Post](https://medium.com/@e.wambugu192/user-authentication-with-react-js-and-appwrite-30c9096e92b2)
 
 * **Shuttery** - Shuttery is a web app which fetches and lets you download beautiful pictures from Unsplash to satisfy all your artistic needs. Secure App, with Google OAuth using an Appwrite backend. [Source Code](https://github.com/muKaustav/Appwrite-DemoApp-Hacktoberfest-2021) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-12
-
-* **Made with Appwrite (Next.js)** This project can be used to collect information about projects which are built using Appwrite and can also be a place of a showcase for such projects. Built with Next.js and Appwrite. [Source Code](https://github.com/harisarang/madewithappwrite) ⭐ 4 | 🐛 1 | 🌐 JavaScript | 📅 2021-10-29 [Demo](https://madewithappwrite.vercel.app/) [Tutorial](https://dev.to/harisarang/build-a-web-app-using-nextjs-and-appwrite-4a0l)
 
 * **Tourpal** - Tourpal is a travel journal web app in which you can store all your travel experiences at one place. The app is built with ReactJs and Appwrite. At the same time, it is a completely secure app and uses Google authentication. [Source Code](https://github.com/drishtipeshwani/Tourpal) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-27
 
@@ -406,6 +404,8 @@ Share your apps here! Submit a pull request!
 * **Pastebin Clone built with Appwrite** - A simple pastebin clone built in React with Appwrite using Google OAuth for Authentication [Source Code](https://github.com/dro-1/appwrite-pastebin-clone) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-31
 
 * **Chatwrite** -- A simple, no-login chat app made with Appwrite and React. [Source Code](https://github.com/DarthFloopy/Chatwrite) ⭐ 0 | 🐛 6 | 🌐 TypeScript | 📅 2023-01-07
+
+* **Made with Appwrite (Next.js)** This project can be used to collect information about projects which are built using Appwrite and can also be a place of a showcase for such projects. Built with Next.js and Appwrite. [Source Code](https://github.com/harisarang/madewithappwrite) [Demo](https://madewithappwrite.vercel.app/) [Tutorial](https://dev.to/harisarang/build-a-web-app-using-nextjs-and-appwrite-4a0l)
 
 * **Building with Appwrite and Netlify** [Blog](https://medium.com/p/dcffb85ddcf8)
 
@@ -445,7 +445,7 @@ Share your apps here! Submit a pull request!
 
 * **Appwrite + Nuxt 3 Workout-Buddy** This is a Nuxt 3 App that uses Appwrite as a backend to showcase the uses of Appwrite Databases and Collections, Authentication, and Pinia stores through CRUD operations! [Source Code](https://github.com/EshaanAgg/workout-buddy) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2022-10-24
 
-* **Wishlist** An open-source wishlist app, created as an alternative to Amazon Wishlists or a simple Google doc [Source Code](https://github.com/JackBailey/Wishlist) ⭐ 3 | 🐛 9 | 🌐 Vue | 📅 2026-12-01
+* **Wishlist** An open-source wishlist app, created as an alternative to Amazon Wishlists or a simple Google doc [Source Code](https://github.com/JackBailey/Wishlist) ⭐ 3 | 🐛 4 | 🌐 Vue | 📅 2027-01-01
 
 * **(Appwrite + Nuxt) DeUrl** A simple URL Shortener app made with appwrite and NuxtJs. [Source Code](https://github.com/AVDiv/appwrite_nuxtjs_url_shortner) ⭐ 2 | 🐛 0 | 🌐 Vue | 📅 2023-03-05
 
@@ -494,12 +494,12 @@ Share your apps here! Submit a pull request!
 
 ## Playgrounds and Snippets
 
-* [Playground for Flutter](https://github.com/appwrite/playground-for-flutter) ⭐ 127 | 🐛 8 | 🌐 C++ | 📅 2026-11-28
-* [Playground for Web](https://github.com/appwrite/playground-for-web) ⭐ 107 | 🐛 19 | 🌐 HTML | 📅 2026-11-30
-* [Playground for Python](https://github.com/appwrite/playground-for-python) ⭐ 72 | 🐛 11 | 🌐 Python | 📅 2026-11-30
-* [Playground for Node.js](https://github.com/appwrite/playground-for-node) ⭐ 71 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-01
-* [Playground for Android](https://github.com/appwrite/playground-for-android) ⭐ 71 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28
-* [Playground for Deno](https://github.com/appwrite/playground-for-deno) ⭐ 34 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-09
+* [Playground for Flutter](https://github.com/appwrite/playground-for-flutter) ⭐ 127 | 🐛 7 | 🌐 C++ | 📅 2026-12-18
+* [Playground for Web](https://github.com/appwrite/playground-for-web) ⭐ 107 | 🐛 16 | 🌐 HTML | 📅 2026-12-26
+* [Playground for Python](https://github.com/appwrite/playground-for-python) ⭐ 72 | 🐛 10 | 🌐 Python | 📅 2026-12-26
+* [Playground for Node.js](https://github.com/appwrite/playground-for-node) ⭐ 71 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-22
+* [Playground for Android](https://github.com/appwrite/playground-for-android) ⭐ 71 | 🐛 7 | 🌐 Kotlin | 📅 2026-12-24
+* [Playground for Deno](https://github.com/appwrite/playground-for-deno) ⭐ 35 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-09
 * [Playground for Android with Retrofit](https://github.com/subhav13/Appwrite-Playground-for-Android-with-Retrofit) ⭐ 0 | 🐛 0 | 🌐 Java | 📅 2020-10-03
 * [Create a collection with Node.js](https://gist.github.com/eldadfux/0591d2205311b02966e5e365fbafad2a)
 
@@ -507,19 +507,19 @@ Share your apps here! Submit a pull request!
 
 ### Official Appwrite SDKs
 
-* [Appwrite Flutter SDK](https://github.com/appwrite/sdk-for-flutter) ⭐ 421 | 🐛 22 | 🌐 Dart | 📅 2026-11-27
-* [Appwrite Web SDK](https://github.com/appwrite/sdk-for-web) ⭐ 336 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-26
-* [Appwrite Python SDK](https://github.com/appwrite/sdk-for-python) ⭐ 266 | 🐛 3 | 🌐 Python | 📅 2026-12-01
-* [Appwrite Node.js SDK](https://github.com/appwrite/sdk-for-node) ⭐ 256 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01
-* [Appwrite Android SDK](https://github.com/appwrite/sdk-for-android) ⭐ 156 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-26
-* [Appwrite PHP SDK](https://github.com/appwrite/sdk-for-php) ⭐ 154 | 🐛 1 | 🌐 PHP | 📅 2026-12-01
-* [Appwrite .NET SDK](https://github.com/appwrite/sdk-for-dotnet) ⭐ 128 | 🐛 1 | 🌐 C# | 📅 2026-12-01 (beta)
-* [Appwrite Apple SDK](https://github.com/appwrite/sdk-for-apple) ⭐ 127 | 🐛 3 | 🌐 Swift | 📅 2026-11-26
-* [Appwrite Dart SDK](https://github.com/appwrite/sdk-for-dart) ⭐ 119 | 🐛 8 | 🌐 Dart | 📅 2026-12-01
-* [Appwrite Kotlin SDK](https://github.com/appwrite/sdk-for-kotlin) ⭐ 92 | 🐛 2 | 🌐 Kotlin | 📅 2026-12-01
+* [Appwrite Flutter SDK](https://github.com/appwrite/sdk-for-flutter) ⭐ 422 | 🐛 23 | 🌐 Dart | 📅 2026-12-08
+* [Appwrite Web SDK](https://github.com/appwrite/sdk-for-web) ⭐ 336 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-30
+* [Appwrite Python SDK](https://github.com/appwrite/sdk-for-python) ⭐ 265 | 🐛 4 | 🌐 Python | 📅 2026-12-18
+* [Appwrite Node.js SDK](https://github.com/appwrite/sdk-for-node) ⭐ 254 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-30
+* [Appwrite Android SDK](https://github.com/appwrite/sdk-for-android) ⭐ 156 | 🐛 12 | 🌐 Kotlin | 📅 2026-12-08
+* [Appwrite PHP SDK](https://github.com/appwrite/sdk-for-php) ⭐ 154 | 🐛 1 | 🌐 PHP | 📅 2026-12-08
+* [Appwrite Apple SDK](https://github.com/appwrite/sdk-for-apple) ⭐ 130 | 🐛 3 | 🌐 Swift | 📅 2026-12-08
+* [Appwrite .NET SDK](https://github.com/appwrite/sdk-for-dotnet) ⭐ 128 | 🐛 2 | 🌐 C# | 📅 2026-12-18 (beta)
+* [Appwrite Dart SDK](https://github.com/appwrite/sdk-for-dart) ⭐ 119 | 🐛 8 | 🌐 Dart | 📅 2026-12-18
+* [Appwrite Kotlin SDK](https://github.com/appwrite/sdk-for-kotlin) ⭐ 92 | 🐛 2 | 🌐 Kotlin | 📅 2026-12-18
 * [Appwrite Deno SDK](https://github.com/appwrite/sdk-for-deno) ⭐ 81 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-15
-* [Appwrite Ruby SDK](https://github.com/appwrite/sdk-for-ruby) ⭐ 64 | 🐛 1 | 🌐 Ruby | 📅 2026-12-01
-* [Appwrite Swift SDK](https://github.com/appwrite/sdk-for-swift) ⭐ 56 | 🐛 2 | 🌐 Swift | 📅 2026-12-01
+* [Appwrite Ruby SDK](https://github.com/appwrite/sdk-for-ruby) ⭐ 64 | 🐛 1 | 🌐 Ruby | 📅 2026-12-18
+* [Appwrite Swift SDK](https://github.com/appwrite/sdk-for-swift) ⭐ 56 | 🐛 2 | 🌐 Swift | 📅 2026-12-18
 
 ### Community-Built SDKs
 
@@ -530,10 +530,10 @@ Share your apps here! Submit a pull request!
 
 ## Tools
 
-* [Appwrite CLI](https://github.com/appwrite/sdk-for-cli) ⭐ 105 | 🐛 0 | 🌐 Go | 📅 2026-12-01 interact with your Appwrite server side APIs from your terminal.
+* [Appwrite CLI](https://github.com/appwrite/sdk-for-cli) ⭐ 105 | 🐛 1 | 🌐 Go | 📅 2026-12-30 interact with your Appwrite server side APIs from your terminal.
 * [Fetch Appwrite Types](https://github.com/YsarocK/fetch-appwrite-types) ⭐ 38 | 🐛 1 | 🌐 TypeScript | 📅 2024-11-16 generate Typescript Interfaces from Appwrite DB
 * [Flutter Appwrite Account Kit](https://github.com/lohanidamodar/flappwrite_account_kit) ⭐ 34 | 🐛 4 | 🌐 Dart | 📅 2024-08-02
-* [Appwrite Explorer](https://github.com/stnguyen90/appwrite-explorer) ⭐ 19 | 🐛 10 | 🌐 TypeScript | 📅 2026-03-19 explore different aspects of an Appwrite project from the front end
+* [Appwrite Explorer](https://github.com/stnguyen90/appwrite-explorer) ⭐ 20 | 🐛 10 | 🌐 TypeScript | 📅 2026-03-19 explore different aspects of an Appwrite project from the front end
 * [Appwrite Funcover](https://github.com/BoolCode/appwrite-funcover) ⚠️ Archived "Cover" your Appwrite G3 functions with a dedicated endpoint, for static pages, direct execution and more.
 * [AdminWrite](https://github.com/singhbhaskar/AdminWrite) ⭐ 9 | 🐛 1 | 🌐 Svelte | 📅 2023-05-10 helper tool for Appwrite to perform bulk operations during development for Database and Users.
 * [Appwrite extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Streamlux.vscode-appwrite) proudly built by [@alexweininger](https://github.com/alexweininger) and the [@streamlux](https://github.com/streamlux) team.
@@ -557,4 +557,4 @@ You can also find the [Appwrite Topic on GitHub](https://github.com/topics/appwr
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
