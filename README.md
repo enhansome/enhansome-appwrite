@@ -345,7 +345,7 @@ Share your apps here! Submit a pull request!
 
 ### React
 
-* **Multi-Tenant Cake House** - A Multi-Tenant app built with Appwrite and Refine [Website](https://refine.dev/docs/advanced-tutorials/multi-tenancy/appwrite/) | [Source Code](https://github.com/refinedev/refine/tree/master/examples/multi-tenancy/appwrite) ⭐ 36,184 | 🐛 94 | 🌐 TypeScript | 📅 2026-09-10
+* **Multi-Tenant Cake House** - A Multi-Tenant app built with Appwrite and Refine [Website](https://refine.dev/docs/advanced-tutorials/multi-tenancy/appwrite/) | [Source Code](https://github.com/refinedev/refine/tree/master/examples/multi-tenancy/appwrite) ⭐ 36,188 | 🐛 97 | 🌐 TypeScript | 📅 2026-09-10
 
 * **Appwrite + React Todo MVC** A simple todo app built with Appwrite and React. [Source Code](https://github.com/appwrite/todo-with-react) ⚠️ Archived [Demo](https://appwrite-todo-with-react.vercel.app/)
 
@@ -445,7 +445,7 @@ Share your apps here! Submit a pull request!
 
 * **Appwrite + Nuxt 3 Workout-Buddy** This is a Nuxt 3 App that uses Appwrite as a backend to showcase the uses of Appwrite Databases and Collections, Authentication, and Pinia stores through CRUD operations! [Source Code](https://github.com/EshaanAgg/workout-buddy) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2022-10-24
 
-* **Wishlist** An open-source wishlist app, created as an alternative to Amazon Wishlists or a simple Google doc [Source Code](https://github.com/JackBailey/Wishlist) ⭐ 3 | 🐛 4 | 🌐 Vue | 📅 2027-01-01
+* **Wishlist** An open-source wishlist app, created as an alternative to Amazon Wishlists or a simple Google doc [Source Code](https://github.com/JackBailey/Wishlist) ⭐ 3 | 🐛 4 | 🌐 Vue | 📅 2027-01-02
 
 * **(Appwrite + Nuxt) DeUrl** A simple URL Shortener app made with appwrite and NuxtJs. [Source Code](https://github.com/AVDiv/appwrite_nuxtjs_url_shortner) ⭐ 2 | 🐛 0 | 🌐 Vue | 📅 2023-03-05
 
@@ -507,19 +507,19 @@ Share your apps here! Submit a pull request!
 
 ### Official Appwrite SDKs
 
-* [Appwrite Flutter SDK](https://github.com/appwrite/sdk-for-flutter) ⭐ 422 | 🐛 23 | 🌐 Dart | 📅 2026-12-08
-* [Appwrite Web SDK](https://github.com/appwrite/sdk-for-web) ⭐ 336 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-30
-* [Appwrite Python SDK](https://github.com/appwrite/sdk-for-python) ⭐ 265 | 🐛 4 | 🌐 Python | 📅 2026-12-18
-* [Appwrite Node.js SDK](https://github.com/appwrite/sdk-for-node) ⭐ 254 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-30
-* [Appwrite Android SDK](https://github.com/appwrite/sdk-for-android) ⭐ 156 | 🐛 12 | 🌐 Kotlin | 📅 2026-12-08
-* [Appwrite PHP SDK](https://github.com/appwrite/sdk-for-php) ⭐ 154 | 🐛 1 | 🌐 PHP | 📅 2026-12-08
-* [Appwrite Apple SDK](https://github.com/appwrite/sdk-for-apple) ⭐ 130 | 🐛 3 | 🌐 Swift | 📅 2026-12-08
-* [Appwrite .NET SDK](https://github.com/appwrite/sdk-for-dotnet) ⭐ 128 | 🐛 2 | 🌐 C# | 📅 2026-12-18 (beta)
-* [Appwrite Dart SDK](https://github.com/appwrite/sdk-for-dart) ⭐ 119 | 🐛 8 | 🌐 Dart | 📅 2026-12-18
-* [Appwrite Kotlin SDK](https://github.com/appwrite/sdk-for-kotlin) ⭐ 92 | 🐛 2 | 🌐 Kotlin | 📅 2026-12-18
+* [Appwrite Flutter SDK](https://github.com/appwrite/sdk-for-flutter) ⭐ 422 | 🐛 23 | 🌐 Dart | 📅 2027-01-02
+* [Appwrite Web SDK](https://github.com/appwrite/sdk-for-web) ⭐ 337 | 🐛 3 | 🌐 TypeScript | 📅 2027-01-02
+* [Appwrite Python SDK](https://github.com/appwrite/sdk-for-python) ⭐ 265 | 🐛 4 | 🌐 Python | 📅 2027-01-02
+* [Appwrite Node.js SDK](https://github.com/appwrite/sdk-for-node) ⭐ 254 | 🐛 5 | 🌐 TypeScript | 📅 2027-01-02
+* [Appwrite Android SDK](https://github.com/appwrite/sdk-for-android) ⭐ 156 | 🐛 12 | 🌐 Kotlin | 📅 2027-01-02
+* [Appwrite PHP SDK](https://github.com/appwrite/sdk-for-php) ⭐ 154 | 🐛 1 | 🌐 PHP | 📅 2027-01-02
+* [Appwrite Apple SDK](https://github.com/appwrite/sdk-for-apple) ⭐ 130 | 🐛 3 | 🌐 Swift | 📅 2027-01-02
+* [Appwrite .NET SDK](https://github.com/appwrite/sdk-for-dotnet) ⭐ 128 | 🐛 2 | 🌐 C# | 📅 2027-01-02 (beta)
+* [Appwrite Dart SDK](https://github.com/appwrite/sdk-for-dart) ⭐ 119 | 🐛 8 | 🌐 Dart | 📅 2027-01-02
+* [Appwrite Kotlin SDK](https://github.com/appwrite/sdk-for-kotlin) ⭐ 92 | 🐛 2 | 🌐 Kotlin | 📅 2027-01-02
 * [Appwrite Deno SDK](https://github.com/appwrite/sdk-for-deno) ⭐ 81 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-15
-* [Appwrite Ruby SDK](https://github.com/appwrite/sdk-for-ruby) ⭐ 64 | 🐛 1 | 🌐 Ruby | 📅 2026-12-18
-* [Appwrite Swift SDK](https://github.com/appwrite/sdk-for-swift) ⭐ 56 | 🐛 2 | 🌐 Swift | 📅 2026-12-18
+* [Appwrite Ruby SDK](https://github.com/appwrite/sdk-for-ruby) ⭐ 64 | 🐛 1 | 🌐 Ruby | 📅 2027-01-02
+* [Appwrite Swift SDK](https://github.com/appwrite/sdk-for-swift) ⭐ 56 | 🐛 2 | 🌐 Swift | 📅 2027-01-02
 
 ### Community-Built SDKs
 
@@ -557,4 +557,4 @@ You can also find the [Appwrite Topic on GitHub](https://github.com/topics/appwr
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
